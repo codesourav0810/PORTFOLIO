@@ -1,0 +1,923 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(255, 233, 227);
+
+}
+/*ANIMATIONS*/
+@keyframes spin{ /*carousel animation*/
+  from{
+    transform: translateX(0);
+  }
+  to{
+    transform: translateX(-100%);
+  }
+}
+@keyframes appear{
+  from{
+    opacity: 0;
+   transform: translatex(100%);
+  }
+  to{
+    opacity: 1;
+    transform: translatex(0);
+  }
+}
+@keyframes appear2{
+  from{
+    opacity: 0;
+   scale: 0.5;
+  }
+  to{
+    opacity: 1;
+    scale:1 ;
+  }
+}
+.role{
+  animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 40%;
+}
+.image1{
+    animation:appear linear;
+    animation-timeline: view(); /*view indicates that the animation happens when the particular element is visible on the screen*/
+    animation-range: entry 0 cover 40%; /*entry indicates that the animation starts when the element enters the viewport, and cover 40% indicates that the animation will be completed when 40% of the element is visible in the viewport*/
+}
+.image2{
+  animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 40%;
+}
+.image3{
+  animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 40%;
+}
+.text2{
+  animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 15%;
+}
+.paragraph1{
+  animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 15%;
+}
+.head{
+      animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 30%;
+}
+.paragraph2{
+    animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 30%;
+}
+.head2{
+      animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 30%;
+}
+.education{
+      animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 30%;
+}
+.head3{
+  animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 30%;
+}
+.toolsused{
+  animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 30%;
+}
+.head4{
+    animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 30%;
+}
+.box{
+      animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 30%;
+}
+.head5{
+    animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 30%;
+}
+.contain{
+      animation: appear2 linear;
+  animation-timeline: view();
+  animation-range: entry 0 cover 30%;
+}
+.getintouchimage{
+animation:appear linear;
+    animation-timeline: view(); /*view indicates that the animation happens when the particular element is visible on the screen*/
+    animation-range: entry 0 cover 40%; /*entry indicates that the animation starts when the element enters the viewport, and cover 40% indicates that the animation will be completed when 40% of the element is visible in the viewport*/
+}
+/*STYLING*/
+.main {
+  width: 100%;
+  height: auto;
+  background-color: transparent;
+}
+.herosection{
+  width: 100%;
+  margin-bottom: 5%;
+}
+
+.navbar {
+  width: 90%;
+  height: 10vh;
+  margin: 10px;
+  padding: 0px 4vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 100; /*Ensure the navbar stays on top of other content*/
+  background-color: transparent;
+}
+
+.navbar h2 {
+  font-family: antonio;
+  font-size: 1.5vw;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  cursor: pointer; /*turns the cursor into a hand pointer*/
+  color: #ffa800;
+}
+
+.portfoliotext {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 6vw;
+  margin-top: 14px;
+  padding: 10px;
+  padding-top: 0px;
+  padding-left: 5vh;
+  width: 80%;
+  min-height: 60vw;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  color: rgb(157, 41, 41);
+  overflow: hidden;
+  position: relative;
+  left: 10%;
+}
+.portfolio {
+  position: absolute;
+  bottom: 56%;
+  left: 22%;
+  background-color: transparent;
+}
+.creative {
+  position: absolute;
+  top: 5vw;
+  left: 23%;
+  width: auto;
+  font-family: "Allura", cursive;
+  font-weight: 600;
+  font-style: normal;
+  background-color: transparent;
+  font-size: 8vw;
+  color: #ffa800;
+  display: inline-block;
+  transform: rotate(353deg);
+}
+.profileimg {
+  width: auto;
+  height: 90vh;
+  background-color: transparent;
+  position: absolute;
+  bottom: 0%;
+  top: 1.9%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  object-fit: contain;
+  object-position: bottom;
+  display: block;
+  mask-image: linear-gradient(
+    to bottom,
+    black 80%,
+    transparent 100%
+  ); /*for masking in chrome,edge,firefox*/
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    black 80%,
+    transparent 100%
+  ); /*for masking in safari*/
+}
+.text1 {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0.8%;
+    position: absolute;
+      top: 23vw;
+    left: 0;
+  z-index: 4;
+  font-size: 0.5rem;
+  color: rgb(157, 41, 41);
+  font-family: antonio;
+  gap: 28vw;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.role{
+   font-family: "Allura", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.5vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color:rgb(157, 41, 41) ;
+ margin-top: -12vw; /* move upward */
+  position: relative;
+  z-index: 5;
+}
+.welprofile {
+  width: 100%;
+  height: 30vw;
+  color: rgb(157, 41, 41);
+  padding: 1.8%;
+  padding-left: 10%;
+  padding-top: 3%;
+}
+.text2 {
+  background-color: transparent;
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 5vw;
+  width: 41%;
+  height: auto;
+  line-height: 1.3;
+}
+.paragraph1 {
+  background-color: transparent;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.5vw;
+  width: 40%;
+  height: auto;
+  margin-top: 2vw;
+}
+.image1{
+  width: auto;
+  height: 65vh;
+  background-color: transparent;
+  position: relative;
+  bottom: 17vw;
+  right:10%;
+}
+.subwelprofile{
+  display: flex;  
+  justify-content: space-between;
+}
+.introduction{
+  width: 100%;
+  min-height: 100vh;
+    background-color: transparent;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.images{
+    display: flex;
+    justify-content: flex-start;
+    gap: 8%;
+    padding: 10%;
+    padding-left: 11%;
+    height: auto;
+    width: 77%;
+}
+.image2{
+    width: 24vh;
+    height: 22vw;
+    border-radius: 200px;
+    overflow: hidden;
+    object-fit: cover;
+}
+.image3{
+    width: 24vh;
+    height: 22vw;
+    border-radius: 200px;
+    overflow: hidden;
+    object-fit: cover;
+    position: relative;
+    top: 7vw;
+}
+.intro{
+  display: flex;
+  flex-direction: column;
+  margin: 2%;
+  padding: 1.8%;
+  padding-top: 12%;
+  width: auto;
+  height: auto;
+  color: rgb(157, 41, 41);
+
+}
+.head{
+padding-left: 20%;
+    background-color: transparent;
+    font-family: "Anton", sans-serif;
+    padding-bottom: 3%;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 5vw;
+    width: max-content;
+    height: auto;
+}
+.paragraph2{
+    background-color: transparent;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.5vw;
+  width: 100%;
+  height: auto;
+  margin-top:0.5vw;
+}
+.education{
+  padding: 3%;
+  padding-top:4%;
+  width: 100%;
+  height:auto;
+  background-color: transparent;
+  display: flex;
+  justify-content: space-around;
+  gap: 2%;
+}
+
+.head2{
+  margin-bottom: 20px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  position: relative;
+}
+.subhead{
+    padding-top: 10px;
+    padding-left: 5%;
+    background-color: transparent;
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 6vw;
+    width: 69%;
+    height: auto;
+    color: rgb(157, 41, 41);
+    display: flex;
+    justify-content: center;
+}
+
+.image5{
+    width: 32%;
+    height: 90%;
+    border-radius: 100px;
+    position: absolute;
+    top:7%;
+    right: 12vh;
+    overflow: hidden;
+    object-fit: cover;
+    mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+}
+.education div{
+  width: 30%;
+  height: max-content;
+  background-color: rgb(245, 240, 240);
+  color: rgb(157, 41, 41);
+  border-radius: 15px;
+  padding: 2%;
+}
+
+.date{
+   font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1.5vw;
+    color:rgb(223, 111, 111);
+}
+.name{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.3vw;
+}
+
+.detail{
+    font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 1vw;
+  margin-top: 1vw;
+}
+
+/*BACKGROUND BORDER GRADIENT FOR EDUCATION*/
+/*.educationdiv{
+  position: relative;
+}
+/*The ::before and ::after pseudo-elements are used to create decorative elements that can be styled independently of the main content. In this case, they are used to create a conic gradient border around the education div. The ::before element is blurred and has reduced opacity to create a glowing effect, while the ::after element provides a sharper border. Both elements are positioned absolutely to ensure they align perfectly with the education div, and they are placed behind the main content using z-index.*/
+/*.educationdiv::after, .educationdiv::before{
+content: '';
+position: absolute;
+height: 100%;
+width:100%;
+background-image: conic-gradient( red,blue,  red);
+top:50%;
+left: 50%;
+translate: -50% -50%;
+z-index:-1;
+padding:3px;
+  border-radius: 15px;
+}*/
+
+/*.educationdiv::before{
+  filter: blur(1rem);
+  opacity: 0.5;
+}
+/***/
+
+.devhead{
+  padding-left: 0%;
+  padding-bottom: 0.5%;
+
+}
+.editinghead{
+  padding-left: 0%;
+  padding-bottom: 0%;
+
+}
+.aihead{
+  padding-left: 0%;
+
+}
+.head3{
+  display: flex;
+  justify-content: center;
+  padding-top: 4%;
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 3vw;
+    width: 100%;
+    height: auto;
+    color: rgb(157, 41, 41);
+}
+
+
+.tools{
+  height: auto;
+  width: 100%;
+  height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.tools h2{
+  font-family: "Allura", cursive;
+  font-weight: 600;
+  font-style: normal;
+  background-color: transparent;
+  font-size: 4vw;
+  color: rgb(157, 41, 41);
+    width: max-content;
+    height: auto;
+}
+.headcentre{
+  width:100%;
+  display: flex;
+  justify-content: center;
+}
+.toolsused{
+  width:100%;
+  padding: 3%;
+  margin-top: 0%;
+}
+.devimg{
+  width: 17vh;
+  height: auto;
+  object-fit: contain;
+  object-position: bottom;
+  flex: 0 0 5em;
+}
+.designimg{
+    width: 13vh;
+  height: auto;
+  object-fit: contain;
+  object-position: bottom;
+  flex: 0 0 5em;
+}
+
+.image6{
+  width: 11vh;
+  height: auto;
+}
+.image7 {
+    width: 13vh;
+}
+.image8 {
+    width: 12.5vh;
+    height: auto;
+    padding-bottom: 0.2%;
+}
+.image9{
+    width: 19vh;
+    height: auto;
+    position: relative;
+    bottom: 2%;
+}
+.image10{
+  width: 16vh;
+}
+.image11{
+  width:14vh;
+}
+.image12{
+  height: auto;
+  width: 15vh;
+}
+
+.image14{
+  border-radius: 6px;
+    width: 12vh;
+    height: auto;
+
+}
+.image15{
+  width:14vh;
+}
+.image16{
+  width: 14vh;
+}
+.image17{
+  width: 14vh;
+}
+.image29{
+      width: 1vh;
+    height: auto;
+}
+.image20{
+    width: 12vh;
+}
+.image23{
+      width: 12vh;
+}
+.image25{
+  width:15vh;
+}
+.image26{
+  width: 15vh;
+}
+.imageset1{
+  padding-right:1.4em;
+  display: flex;
+  justify-content: space-around;
+    align-items: center;
+  gap: 2em;
+    object-fit: cover;
+     animation:spin 44s infinite  linear;/*spin is the name of the animation, 5s is the duration of one cycle of the animation, infinite indicates that the animation will repeat indefinitely, and linear specifies that the animation should progress at a constant speed.*/
+}
+
+.imageset2{
+  padding-top:2%;
+  display: flex;
+  justify-content: space-around;
+    align-items: center;
+  gap: 2em;
+    object-fit: cover;
+     animation:spin 16s infinite  linear; /*spin is the name of the animation, 5s is the duration of one cycle of the animation, infinite indicates that the animation will repeat indefinitely, and linear specifies that the animation should progress at a constant speed.*/
+}
+.imageset3{
+    padding-top:2%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+gap: 4em;
+    object-fit: cover;
+         animation:spin 16s infinite  linear; /*spin is the name of the animation, 5s is the duration of one cycle of the animation, infinite indicates that the animation will repeat indefinitely, and linear specifies that the animation should progress at a constant speed.*/
+}
+
+/*AUTO CAROUSEL ANIMATION*/
+
+.devanimation{
+  display: flex;
+  overflow-x:auto; /*adds scrollbar*/
+  gap:5.5em;
+}
+.devanimation::-webkit-scrollbar{ 
+ display: none; /*hides scrollbar*/
+}
+
+.editinganimation{
+  display: flex;
+  overflow-x:auto; /*adds scrollbar*/
+  gap:2em;
+}
+.editinganimation::-webkit-scrollbar{ 
+  display: none; /*hides scrollbar*/
+}
+
+.aianimation{
+    display: flex;
+  overflow-x:auto; /*adds scrollbar*/
+  gap:7em;
+}
+.aianimation::-webkit-scrollbar{ 
+  display: none; /*hides scrollbar*/
+}
+
+/*------------*/
+.head4{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3vw;
+    color: rgb(157, 41, 41);
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+/* WORK EXPERIENCE SECTION */
+.workexp{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: stretch;
+    padding: 50px 5%;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.box{
+    width: 260px;
+    min-height: 420px;
+    border-radius: 28px;
+    padding: 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* DIFFERENT CARD COLORS */
+.exp1{
+    background-color: #f5d183;
+}
+
+.exp2{
+    background-color: #d84c4c;
+}
+
+.exp3{
+    background-color: #f5d183;
+}
+
+/* HEADING */
+.subexp{
+  font-family: antonio;
+  font-size: 1.5vw;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+.subexp1{
+  color:#d84c4c;
+}
+.subexp3{
+  color:#d84c4c;
+}
+
+.expdate{
+font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2vw;
+  
+}
+
+/* INNER CONTENT BOX */
+.content{
+    margin-top: 20px;
+    width: 100%;
+    border-radius: 18px;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.25);
+}
+
+/* LIST */
+.content ul{
+    padding-left: 18px;
+}
+
+.content li{
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/*SEE MORE BUTTON*/
+.more{
+  margin-bottom: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.button1{
+  text-align: start;
+  border-radius: 15px;
+  width: auto;
+  font-size: 1.2vw;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  border: none;
+  background-color: #ffa800;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.arrow{
+  padding-left: 8px;
+  width:2em;
+  height: auto;
+}
+.arrowimg{
+    display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+/*GET IN TOUCH*/
+.getintouch{
+  padding:5%;
+  width: 100%;
+  height: auto;
+position: relative;
+color: rgb(223, 111, 111);
+} 
+.getintouchimage{
+    width: 34%;
+    position: absolute;
+    left: 65%;
+    bottom: 15%;
+}
+.touchhead{
+      font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3vw;
+  padding-bottom: 10px;
+      color:rgb(157, 41, 41);
+
+}
+.head5{
+   font-size: 1.2vw;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.4;
+  width:100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.containers{
+width: 65%;
+  border-radius: 15px;
+  background-color: rgb(255, 255, 255);
+  margin-top: 5%;
+  padding: 2%;
+}
+.contain{
+width: 48%;
+  min-height: 130px;   /* makes box taller */
+  border-radius: 15px;
+  background-color: rgb(245, 240, 240);
+  display: flex;
+  align-items: center;
+  padding: 25px;       /* more inner spacing */
+  gap: 20px;          
+}
+
+.image30{
+  width:11%;
+  height:47%;
+      margin-top: 3%;
+}
+.image31{
+    width:11%;
+  height:47%;
+   margin-top: 3%;
+}
+.image32{
+      width:11%;
+  height:47%;
+   margin-top: 3%;
+}
+.image33{
+        width:11%;
+  height:47%;
+   margin-top: 3%;
+}
+.image34{
+        width:11%;
+  height:47%;
+   margin-top: 3%;
+}
+.image35{
+        width:11%;
+  height:47%;
+   margin-top: 3%;
+}
+.contactimg{
+  border-radius: 10px;
+}
+.subcontainer{
+  display: flex;
+  justify-content: space-between;
+  gap: 2em;
+  margin-bottom:1.5em;
+}
+.text1getintouch{
+    display: flex;
+    flex-direction: column;
+    padding:10px;
+}
+.mailhead{
+    color:rgb(157, 41, 41);
+    font-size: 1.2vw;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.instahead{
+    color:rgb(157, 41, 41);
+      font-size: 1.2vw;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  padding-bottom: 5px;
+}
+.Githubhead{
+    color:rgb(157, 41, 41);
+      font-size: 1.2vw;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  padding-bottom: 5px;
+}
+.Phonehead{
+    color:rgb(157, 41, 41);
+        font-size: 1.2vw;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  padding-bottom: 5px;
+}
+.getintouchlink{
+  color:#ffa800;
+  text-decoration: none;
+  font-family: "Intel One Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size:1.0vw;
+}
+.maillink{
+   font-size: 1rem;
+  text-decoration: none;
+  word-break: break-word;
+}
